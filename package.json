@@ -1,17 +1,9 @@
 {
   "name": "voice-server",
   "version": "1.0.0",
-  "private": true,
-  "main": "server.js",
-  "type": "commonjs",
-  "scripts": {
-    "start": "node server.js"
-  },
+  "main": "index.js",
   "dependencies": {
-    "openai": "^6.9.1",
-    "ws": "^8.18.0"
-  },
-  "devDependencies": {
-    "@flydotio/dockerfile": "^0.7.10"
+    "ws": "^8.14.0"
   }
 }
+

@@ -10,20 +10,21 @@ primary_region = "fra"
 [[services]]
   internal_port = 8080
   processes = ["app"]
-
   [services.concurrency]
     type = "connections"
     soft_limit = 200
     hard_limit = 500
-
   [[services.ports]]
     port = 80
     handlers = ["http"]
-
   [[services.ports]]
     port = 443
     handlers = ["tls", "http"]
-
   [[services.tcp_checks]]
     interval = 15000
     timeout = 2000
+
+[vm]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256
